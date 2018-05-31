@@ -1,6 +1,6 @@
 ## Hardware and software dependencies
 
-# Software dependencies
+### Software dependencies
 You will need the following software:
 * [Trimmomatic v0.33](http://www.usadellab.org/cms/?page=trimmomatic)(Optional)
 * [Spades v3.8](http://cab.spbu.ru/software/spades/) (Optional)
