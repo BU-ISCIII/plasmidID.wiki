@@ -22,14 +22,14 @@ lib/filter_fasta.sh -i PATH/TO/FILE/plasmids.fna -N -l gene -l partial -l putati
 
 From PlasmidID folder execute:
 
+```bash
+lib/cdhit_cluster.sh -i FILE_TO/plasmids.fna -p -c 100 -M 20000 -T 8
+```
+
 **NOTE**:
 * -i argument is the route to plasmids.fna
 * The output will be the same as the input
 * Memmory (-M) and number of threads (-T) can vary depending on the computer than execute this command
 
-```bash
-lib/cdhit_cluster.sh -i FILE_TO/plasmids.fna -p -c 100 -M 20000 -T 8
-```
 **NOTE2**:
-
 This step is optional, PlasmidID works with any DNA database. Redundancy removal is useful in order to reduce execution time. Also, any other clustering software is welcome.
