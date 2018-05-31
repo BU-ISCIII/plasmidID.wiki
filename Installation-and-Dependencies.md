@@ -1,3 +1,11 @@
+## Installation
+
+PlasmidID does not require installation for now, untill a proper make file is implemented.
+
+In order to execute it, user needs to install all dependencies and execute **plasmidID.sh** from the downloaded directory.
+
+In order to download plasmidID just **clone the repository**.
+
 ## Hardware and software dependencies
 
 ### Software dependencies
