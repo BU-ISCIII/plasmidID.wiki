@@ -16,7 +16,7 @@ for i in $(cat plasmids.txt | awk 'BEGIN{FS="\t"} (NR>2) {if ($6 ~ "N") {print $
 
 From PlasmidID folder execute:
 
-NOTE:
+**NOTE**:
 * -i argument is the route to plasmids.fna
 * The output will be the same as the input
 * Memmory (-M) and number of threads (-T) can vary depending on the computer than execute this command
@@ -24,3 +24,6 @@ NOTE:
 ```bash
 lib/cdhit_cluster.sh -i FILE_TO/plasmids.fna -p -c 100 -M 20000 -T 8
 ```
+**NOTE2**:
+
+This step is optional, PlasmidID works with any DNA database. Redundancy removal is useful in order to reduce execution time. Also, any other clustering software is welcome.
