@@ -1,4 +1,4 @@
-usage : $0 [-1 <R1>] [-2 <R2>] <-d database(fasta)> <-s sample_name> [-g group_name] [options]
+usage : plasmidID.sh <-1 R1> <-2 R2> <-d database(fasta)> <-s sample_name> [-g group_name] [options]
 
 	Mandatory input data:
 	-1 | --R1	<filename>	reads corresponding to paired-end R1 (mandatory)
