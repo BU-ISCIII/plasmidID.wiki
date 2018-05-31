@@ -11,8 +11,14 @@ This command outputs a raw FASTA with about 12000 sequences
 ```bash
 for i in $(cat plasmids.txt | awk 'BEGIN{FS="\t"} (NR>2) {if ($6 ~ "N") {print $6;} else {print $7}}'); do curl -s "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&amp;id=$i&amp;retmode=text&amp;rettype=fasta"; done > plasmids.fna
 ```
+### 3. Remove concepts
 
-### 3. Remove redundancy
+From PlasmidID folder execute:
+
+```bash
+lib/filter_fasta.sh -i PATH/TO/FILE/plasmids.fna -N -l gene -l partial -l putative -l protein -l hypothetical -o PATH/TO/FILE -n plasmids
+```
+### 4. Remove redundancy
 
 From PlasmidID folder execute:
 
