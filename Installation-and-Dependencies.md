@@ -23,5 +23,5 @@ You will need the following software:
 
 All these dependencies must be included in your $PATH for the pipeline to work without editing the code.
 
-# Hardware and configuration
+### Hardware and configuration
 This pipeline has been run and tested with Centos 6.7 
