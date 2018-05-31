@@ -1,3 +1,5 @@
+Please, follow those steps to download a reliable and complete plasmid database. This is going to take several hours but needs to be done only once.
+
 ### 1. Download plasmid database info file:
 
 ftp://ftp.ncbi.nlm.nih.gov/genomes/GENOME_REPORTS/plasmids.txt
