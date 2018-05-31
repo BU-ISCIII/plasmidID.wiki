@@ -15,6 +15,7 @@ for i in $(cat plasmids.txt | awk 'BEGIN{FS="\t"} (NR>2) {if ($6 ~ "N") {print $
 ### 3. Remove redundancy
 
 From PlasmidID folder execute:
+
 NOTE:
 * -i argument is the route to plasmids.fna
 * The output will be the same as the input
