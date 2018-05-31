@@ -18,18 +18,22 @@ From PlasmidID folder execute:
 ```bash
 lib/filter_fasta.sh -i PATH/TO/FILE/plasmids.fna -N -l gene -l partial -l putative -l protein -l hypothetical -o PATH/TO/FILE -n plasmids
 ```
+A file named **plasmids_term.fasta** will be created with -o argument for the output directory and -n for file name.
+
 ### 4. Remove redundancy
 
 From PlasmidID folder execute:
 
 ```bash
-lib/cdhit_cluster.sh -i FILE_TO/plasmids.fna -p -c 100 -M 20000 -T 8
+lib/cdhit_cluster.sh -i PATH/TO/FILE/plasmids_term.fasta -p -c 100 -M 20000 -T 8
 ```
 
 **NOTE**:
-* -i argument is the route to plasmids.fna
+
+* -i argument is the route to and plasmids.fna file
 * The output will be the same as the input
 * Memmory (-M) and number of threads (-T) can vary depending on the computer than execute this command
 
 **NOTE2**:
-This step is optional, PlasmidID works with any DNA database. Redundancy removal is useful in order to reduce execution time. Also, any other clustering software is welcome.
+
+This step is **optional**, PlasmidID works with any DNA database. Redundancy removal is useful in order to reduce execution time. Also, any other clustering software is welcome.
