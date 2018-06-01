@@ -30,3 +30,9 @@ usage : plasmidID.sh <-1 R1> <-2 R2> <-d database(fasta)> <-s sample_name> [-g g
 	-T | --threads	<int>	number of threads
 	-v | --version		version
 	-h | --help		display usage message
+
+## Examples
+
+## Relaunch PlasmidID
+
+Relaunch PlasmidID with different parameters is easy and faster. PlasmidID look for the most 'expensive' files and, if they exist, it skip  the creation process, since they does not need to be executed again to obtain different results. Images and alignment files might be overwritten though, so making a copy is advised.
