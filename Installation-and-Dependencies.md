@@ -1,8 +1,12 @@
 ## Installation
 
-PlasmidID does not require installation for now, untill a proper make file is implemented.
+PlasmidID needs all scripts located in /bin folder to be in the PATH. In order to do so, you need to ad the following command to .bashrc file, normally located in **/home/$USER/.bashrc**:
 
-In order to execute it, user needs to install all dependencies and execute **plasmidID.sh** from the downloaded directory.
+```bash
+export PATH=$PATH:/PATH/TO/PPLASMIDID/plasmidID/bin
+```
+
+In order to execute it, user needs to install all dependencies and execute **plasmidID.sh** with the [required parameters](https://github.com/BU-ISCIII/plasmidID/wiki/Execution).
 
 In order to download plasmidID just **clone the repository**.
 
