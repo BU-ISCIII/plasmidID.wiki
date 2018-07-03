@@ -16,7 +16,7 @@ for i in $(cat plasmids.txt | awk 'BEGIN{FS="\t"} (NR>2) {if ($6 ~ "N") {print $
 From PlasmidID folder execute:
 
 ```bash
-lib/filter_fasta.sh -i PATH/TO/FILE/plasmids.fna -N -l gene -l partial -l putative -l protein -l hypothetical -o PATH/TO/FILE -n plasmids
+filter_fasta.sh -i PATH/TO/FILE/plasmids.fna -N -l gene -l partial -l putative -l protein -l hypothetical -o PATH/TO/FILE -n plasmids
 ```
 A file named **plasmids_term.fasta** will be created with -o argument for the output directory and -n for file name.
 
@@ -25,7 +25,7 @@ A file named **plasmids_term.fasta** will be created with -o argument for the ou
 From PlasmidID folder execute:
 
 ```bash
-lib/cdhit_cluster.sh -i PATH/TO/FILE/plasmids_term.fasta -p -c 100 -M 20000 -T 8
+cdhit_cluster.sh -i PATH/TO/FILE/plasmids_term.fasta -p -c 100 -M 20000 -T 8
 ```
 
 **NOTE**:
