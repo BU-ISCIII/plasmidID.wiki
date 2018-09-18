@@ -22,7 +22,7 @@ Those issues makes the clustering process much harder:
 - cd-hit doesn't handle circular sequences (even circular mode in psi-cd-hit).
 - Erroneous submissions makes larger wrongly-assembled sequences to be reference of plasmids which actually are in the sample.
 
-**To determine non detected clusterization**, the summary image is created with links between the same contigs in order to choose only the most appropriate. The summary image is constructed as follow:
+**To determine non properly clusterized plasmids**, the summary image is created with links between the same contigs in order to choose only the most appropriate. The summary image is constructed as follow:
 
 1. Plasmids selected are placed in a single circle:
 
