@@ -1,7 +1,7 @@
 ## Choosing the plasmids in *Salmonella enterica* subsp. enterica serovar Typhi str. CT18 [(ASM19599v1)](https://www.ncbi.nlm.nih.gov/assembly/GCF_000195995.1):
 
 PlasmidID was executed on simulated reads using this sample. Parameters were 90% coverage and 90% clustering.
-The summary table was opened and ordered by descending order of coverage percentage, resulting in this table:
+The [**summary table**](https://github.com/BU-ISCIII/plasmidID/wiki/Summary-table-and-summary-image) was opened and ordered by descending order of coverage percentage, resulting in this table:
 
 | AC_Number | Length | Species | Description | SEN | 
 | :--- | --- | --- | --- | --- | 
@@ -17,4 +17,20 @@ The summary table was opened and ordered by descending order of coverage percent
 | NC_009981.1 | 208409|  Salmonella enterica |  subsp. enterica serovar Choleraesuis plasmid pMAK1 | 92.5713| 
 | NC_002305.1 | 180461|  Salmonella typhi |  plasmid R27 | 90.8113| 
 
-In this table we can see all plasmids in the database that were **covered more than 90%** and **clustered by an homology of 90%**. In that case there were **11 plasmids**.
+In this table we can see all plasmids in the database that were **covered more than 90%** and **clustered by an homology of 90%**. In that case there were **11 plasmids**:
+- 5 with a size of ~106000 bases
+- 4 with a size of 180000 - 218000 bases
+- 1 with 2090 bases
+- 1 with 4012 bases 
+
+In the [**summary image**](https://github.com/BU-ISCIII/plasmidID/wiki/Summary-table-and-summary-image), those plasmids are represented like that:
+<p align="center"><img src="https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN_summary.png" alt="01_img_guide" width="600"></p>
+<br>
+
+The connections between those 11 plasmids gather them in 4 groups color coded by their contig composition:
+- Dark blue group
+- Light blue + pink + green + red
+- Orange
+- No color (we'll see later)
+<p align="center"><img src="https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN_summary_numbers.png" alt="01_img_guide" width="600"></p>
+<br>
