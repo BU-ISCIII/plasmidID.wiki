@@ -1,12 +1,18 @@
+## Summary table
+
 After running plasmidID on one or many samples, you can execute the next command:
 
 ```bash
 summary_table.sh GROUP_FOLDER
 ```
 
-After that, a file named 00_summary, with a **summary table in TSV format** is generated. This table uncludes extended information such accession number, length, species, description, how many samples within the group have the same plasmid and the percentage of length covered.
+A folder named 00_summary, with a **summary table in TSV format** is generated. This table includes extended information such accession number, length, species, description, how many samples within the group have the same plasmid and the percentage of length covered.
 
-### Choosing the plasmids in *Salmonella enterica* subsp. enterica serovar Typhi str. CT18 [(ASM19599v1)](https://www.ncbi.nlm.nih.gov/assembly/GCF_000195995.1):
+## Summary image
+
+
+
+## Choosing the plasmids in *Salmonella enterica* subsp. enterica serovar Typhi str. CT18 [(ASM19599v1)](https://www.ncbi.nlm.nih.gov/assembly/GCF_000195995.1):
 
 PlasmidID was executed on simulated reads using this sample. Parameters were 90% coverage and 90% clustering.
 The summary table was opened and ordered by descending order of coverage percentage, resulting in this table:
