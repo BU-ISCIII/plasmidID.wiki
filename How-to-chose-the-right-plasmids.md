@@ -1,10 +1,12 @@
 ## Choosing the plasmids in *Salmonella enterica* subsp. enterica serovar Typhi str. CT18 [(ASM19599v1)](https://www.ncbi.nlm.nih.gov/assembly/GCF_000195995.1):
 
+Summarizing, the best options 
+
 PlasmidID was executed on simulated reads using this sample. Parameters were 90% coverage and 90% clustering.
 The [**summary table**](https://github.com/BU-ISCIII/plasmidID/wiki/Summary-table-and-summary-image) was opened and ordered by descending order of coverage percentage, resulting in this table:
 
 | AC_Number | Length | Species | Description | SEN | 
-| :--- | --- | --- | --- | --- | 
+| --- | --- | --- | --- | --- | 
 | NZ_LT904874.1 | 2090|  Salmonella enterica |  subsp. enterica serovar Typhi strain ERL11909 genome assembly plasmid: 3| 100| 
 | NC_003385.1 | 106516|  Salmonella enterica |  subsp. enterica serovar Typhi str. CT18 plasmid pHCM2 | 99.8498| 
 | NZ_LT904880.1 | 106516|  Salmonella enterica |  subsp. enterica serovar Typhi strain ty3-193 genome assembly plasmid: 3| 99.8498| 
@@ -35,5 +37,20 @@ The connections between those 11 plasmids gather them in 4 groups color coded by
 <p align="center"><img src="https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN_summary_numbers.png" alt="01_img_guide" width="600"></p>
 <br>
 
+Now, checking **individual images** of each group we can find: 
+### Group 1, dark blue contig
+| NC_003385.1 | NZ_LT904880.1 | NZ_LT883154.1 | NZ_LT904895.1 | NZ_LT904853.1 |
+| --- | --- | --- | --- | --- |
+| ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_003385.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904880.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT883154.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904895.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904853.1.png) |
+
+All those **reference plasmids** are very similar. Since each sequence start at a different position, cd-hit was unable to cluster them into one single representative sequence, still, reducing clustering parameter lower than 90% may reduce the number of entries in this group in favour of the largest.
+In this sample, NC_003385.1 was the actual plasmid but **all were useful as scaffold**. All reference plasmids unveiled the contig 20 as the actual sequence that belongs to the sample plasmid and, since the genes are annotated over the contig, the final result is independent from the scaffold.
+
+### Group 2, Light blue + pink + green + red
+| NC_003384.1 | NC_013365.1 | 
+| --- | --- |
+| ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_003384.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_013365.1.png) | 
+| NC_009981.1 | NC_002305.1 |
+|![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_009981.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_002305.1.png) | 
 
 🚧UNDER CONSTRUCTION🚧
