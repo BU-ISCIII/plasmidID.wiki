@@ -5,10 +5,10 @@ Summarizing, the best plasmids to use as scaffold are the longest, most-covered 
 1. Execute [summary_table.sh](https://github.com/BU-ISCIII/plasmidID/wiki/Summary-table-and-summary-image) and sort by either size or coverage percentage.
 2. Select the longest most-covered plasmid for each size range aided with the summary image in order to delimit each group.
 3. Analyze contig distribution among candidates using individual images:
-  - Contigs align completely: contig track and complete contig track are very similar.
-  - Contigs don't overlap completely, small contigs should not be included within a large one.
+    * Contigs align completely: contig track and complete contig track are very similar.
+    * Contigs don't overlap completely, small contigs should not be included within a large one.
+4. Check expected annotation looking for plasmidic features such Inc groups or known phenotipic traits such ARG.
 
-  (iii) the contigs distribution among candidates was analyzed at the individual image, to make sure they were contiguous and matched completely (iv) the candidate plasmid annotation was checked, looking for plasmidic features such Inc group or known phenotypic traits such ARG.  
 ## Choosing the plasmids in *Salmonella enterica* subsp. enterica serovar Typhi str. CT18 [(ASM19599v1)](https://www.ncbi.nlm.nih.gov/assembly/GCF_000195995.1):
 
 PlasmidID was executed on simulated reads using this sample. Parameters were 90% coverage and 90% clustering.
