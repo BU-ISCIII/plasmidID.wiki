@@ -1,13 +1,13 @@
-[[Home]]
+1. **[[Home]]**
 
-[[Installation and Dependencies]]
+2. **[[Installation and Dependencies]]**
 
-[[Plasmid Database]]
+3. **[[Plasmid Database]]**
 
-[[Execution]]
+4. **[[Execution]]**
 
-[[Understanding the image: track by track]]
+5. **[[Understanding the image: track by track]]**
 
-[[Summary table and summary image]]
+6. **[[Summary table and summary image]]**
 
-[[How to chose the right plasmids]]
+7. **[[How to chose the right plasmids]]**
