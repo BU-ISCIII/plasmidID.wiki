@@ -51,7 +51,7 @@ Now, checking **individual images** of each group we can find:
 | NC_003385.1 | NZ_LT904880.1 | NZ_LT883154.1 |
 | --- | --- | --- | 
 | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_003385.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904880.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT883154.1.png) | 
-| NZ_LT904895.1 | NZ_LT904853.1 |
+| **NZ_LT904895.1** | **NZ_LT904853.1** |
 ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904895.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904853.1.png) |
 
 All those **reference plasmids** are very similar. Since each sequence start at a different position, cd-hit was unable to cluster them into one single representative sequence, still, reducing clustering parameter lower than 90% may reduce the number of entries in this group in favour of the largest.
@@ -61,7 +61,7 @@ In this sample, NC_003385.1 was the actual plasmid but **all were useful as scaf
 | NC_003384.1 | NC_013365.1 | 
 | --- | --- |
 | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_003384.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_013365.1.png) | 
-| NC_009981.1 | NC_002305.1 |
+| **NC_009981.1** | **NC_002305.1** |
 |![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_009981.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_002305.1.png) | 
 
 NC_003384.1 is the best option since all contigs are correctly distributed, there is no overlap within them. NC_013365.1 and NC_009981.1 are also a good scaffolds. These plasmids are similar but smaller and that is the reason why contigs 44 and 43 partially overlap in complete contig track. Also the main antibiotic resistance module (ARM) is inserted in opposite directions, but does not affect annotation and plasmid reconstruction.
@@ -69,6 +69,15 @@ NC_002305.1 is the worst option between the 4 plasmids in this group. It only re
 
 ### Group 3, orange
 
+<br>
+<p align="center"><img src="https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904874.1.png" alt="01_img_guide" width="400"></p>
+<br>
+This plasmid seems to be another plasmid present in the sample. It is composed by contigs 67 and 61. Contig 67 is aligned completelly, but contig 61 is much longer than the plasmid itself, which points as false positive. Following the steps recommended, we can't find any plamid specific annotation. Finally, we BLASTed those contigs and none of them matched any plasmid, instead they matched chromosomal sequences. We can assume that this is either a wrong submission or there is a tiny plasmid that has partial identity with this this sample. 
 
+### Group 4, no color
+
+<br>
+<p align="center"><img src="https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_K00826.1.png" alt="01_img_guide" width="400"></p>
+<br>
 
 🚧UNDER CONSTRUCTION🚧
