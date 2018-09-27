@@ -70,14 +70,16 @@ NC_002305.1 is the worst option between the 4 plasmids in this group. It only re
 ### Group 3, orange
 
 <br>
-<p align="center"><img src="https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904874.1.png" alt="01_img_guide" width="400"></p>
+<p align="center"><img src="https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904874.1.png" alt="01_img_guide" width="300"></p>
 <br>
 This plasmid seems to be another plasmid present in the sample. It is composed by contigs 67 and 61. Contig 67 is aligned completelly, but contig 61 is much longer than the plasmid itself, which points as false positive. Following the steps recommended, we can't find any plamid specific annotation. Finally, we BLASTed those contigs and none of them matched any plasmid, instead they matched chromosomal sequences. We can assume that this is either a wrong submission or there is a tiny plasmid that has partial identity with this this sample. 
 
 ### Group 4, no color
 
 <br>
-<p align="center"><img src="https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_K00826.1.png" alt="01_img_guide" width="400"></p>
+<p align="center"><img src="https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_K00826.1.png" alt="01_img_guide" width="300"></p>
 <br>
 
-🚧UNDER CONSTRUCTION🚧
+This is a clear example of an absent plasmid. Even though is mapped more than 90% of it small length, those sequences are not in a plasmid within the sample analyzed because no contig matched this plasmid. This is the reason there is no track under the annotation track. No contigs matched the threshold for each track, as explained in [this wiki page](https://github.com/BU-ISCIII/plasmidID/wiki/Understanding-the-image%3A-track-by-track).  
+
+Finally we can assume this sample have 2 plasmids, very similar or identical to NC_003384.1 and NC_003385.1. Both are properly annotated and this annotation is inherent to the sample, not the reference plasmid that is used just as a reference for the actual plasmid reconstruction.
