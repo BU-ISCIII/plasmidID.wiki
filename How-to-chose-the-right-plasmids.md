@@ -48,9 +48,11 @@ The connections between those 11 plasmids gather them in 4 groups color coded by
 
 Now, checking **individual images** of each group we can find: 
 ### Group 1, dark blue contig
-| NC_003385.1 | NZ_LT904880.1 | NZ_LT883154.1 | NZ_LT904895.1 | NZ_LT904853.1 |
-| --- | --- | --- | --- | --- |
-| ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_003385.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904880.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT883154.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904895.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904853.1.png) |
+| NC_003385.1 | NZ_LT904880.1 | NZ_LT883154.1 |
+| --- | --- | --- | 
+| ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_003385.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904880.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT883154.1.png) | 
+| NZ_LT904895.1 | NZ_LT904853.1 |
+![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904895.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904853.1.png) |
 
 All those **reference plasmids** are very similar. Since each sequence start at a different position, cd-hit was unable to cluster them into one single representative sequence, still, reducing clustering parameter lower than 90% may reduce the number of entries in this group in favour of the largest.
 In this sample, NC_003385.1 was the actual plasmid but **all were useful as scaffold**. All reference plasmids unveiled the contig 20 as the actual sequence that belongs to the sample plasmid and, since the genes are annotated over the contig, the final result is independent from the scaffold.
@@ -61,5 +63,12 @@ In this sample, NC_003385.1 was the actual plasmid but **all were useful as scaf
 | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_003384.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_013365.1.png) | 
 | NC_009981.1 | NC_002305.1 |
 |![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_009981.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_002305.1.png) | 
+
+NC_003384.1 is the best option since all contigs are correctly distributed, there is no overlap within them. NC_013365.1 and NC_009981.1 are also a good scaffolds. These plasmids are similar but smaller and that is the reason why contigs 44 and 43 partially overlap in complete contig track. Also the main antibiotic resistance module (ARM) is inserted in opposite directions, but does not affect annotation and plasmid reconstruction.
+NC_002305.1 is the worst option between the 4 plasmids in this group. It only reconstruct the backbone sequence. but fails to reconstruct the ARM. The complete contig track shows a complete overlap between contigs 5 and 19 wich is a symptom of a bad plasmid reconstruction so, in those cases, other options should be considered, in that example all three options are better, being the best NC_003384.1.
+
+### Group 3, orange
+
+
 
 🚧UNDER CONSTRUCTION🚧
