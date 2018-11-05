@@ -15,7 +15,7 @@ PlasmidID was executed on simulated reads using this sample. Parameters were 90%
 The [**summary table**](https://github.com/BU-ISCIII/plasmidID/wiki/Summary-table-and-summary-image) was opened and ordered by descending order of coverage percentage, resulting in this table:
 
 | AC_Number | Length | Species | Description | SEN | 
-| --- | --- | --- | --- | --- | 
+| :--- | :--- | :--- | :--- | :--- | 
 | NZ_LT904874.1 | 2090|  Salmonella enterica |  subsp. enterica serovar Typhi strain ERL11909 genome assembly plasmid: 3| 100| 
 | NC_003385.1 | 106516|  Salmonella enterica |  subsp. enterica serovar Typhi str. CT18 plasmid pHCM2 | 99.8498| 
 | NZ_LT904880.1 | 106516|  Salmonella enterica |  subsp. enterica serovar Typhi strain ty3-193 genome assembly plasmid: 3| 99.8498| 
@@ -49,7 +49,7 @@ The connections between those 11 plasmids gather them in 4 groups color coded by
 Now, checking **individual images** of each group we can find: 
 ### Group 1, dark blue contig
 | NC_003385.1 | NZ_LT904880.1 | NZ_LT883154.1 |
-| --- | --- | --- | 
+| :---: | :---: | :---: | 
 | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_003385.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904880.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT883154.1.png) | 
 | **NZ_LT904895.1** | **NZ_LT904853.1** |
 ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904895.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NZ_LT904853.1.png) |
@@ -59,7 +59,7 @@ In this sample, NC_003385.1 was the actual plasmid but **all were useful as scaf
 
 ### Group 2, Light blue + pink + green + red
 | NC_003384.1 | NC_013365.1 | 
-| --- | --- |
+| :---: | :---: |
 | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_003384.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_013365.1.png) | 
 | **NC_009981.1** | **NC_002305.1** |
 |![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_009981.1.png) | ![](https://github.com/BU-ISCIII/plasmidID/blob/develop/img/SEN30_000195995_NC_002305.1.png) | 
