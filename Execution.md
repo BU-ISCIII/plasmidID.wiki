@@ -1,5 +1,6 @@
-usage : plasmidID.sh <-1 R1> <-2 R2> <-d database(fasta)> <-s sample_name> [-g group_name] [options]
-
+## Usage
+```Bash
+plasmidID.sh -1 <R1> -2 <R2> -d <database(fasta)> -s <sample_name> [-g group_name] [options]
 	Mandatory input data:
 	-1 | --R1	<filename>	reads corresponding to paired-end R1 (mandatory)
 	-2 | --R2	<filename>	reads corresponding to paired-end R2 (mandatory)
@@ -30,6 +31,7 @@ usage : plasmidID.sh <-1 R1> <-2 R2> <-d database(fasta)> <-s sample_name> [-g g
 	-T | --threads	<int>	number of threads
 	-v | --version		version
 	-h | --help		display usage message
+```
 
 ## Examples
 
