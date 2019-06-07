@@ -1,6 +1,6 @@
 ## Installation
 
-PlasmidID needs all scripts located in /bin folder to be in the PATH. In order to do so, you need to ad the following command to .bashrc file, normally located in **/home/$USER/.bashrc**:
+PlasmidID needs all scripts located in /bin folder to be in the PATH. In order to do so, you need to add the following command to .bashrc file, normally located in **/home/$USER/.bashrc**:
 
 ```bash
 export PATH=$PATH:/PATH/TO/PPLASMIDID/plasmidID/bin
